@@ -1,4 +1,4 @@
-# wu_waffle-release
+
 # wu_waffle
 
 명조: 워더링 웨이브의 보물상자와 수집물을 게임 화면 위에서 바로 확인하고 챙길 수 있게 도와주는 Android 앱입니다.
